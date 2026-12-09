@@ -11,7 +11,7 @@ Geschäftsführer: StB Adam Mogyoro, BSc (WU), LL.M.
 Weng 249  
 5453 Werfenweng  
 ATU76433913  
-Telefon: 0043 680 110 33 55  
+E-Mail: [office@freshtax.at](mailto:office@freshtax.at)  
 Mitglied der Kammer der Wirtschaftstreuhänder  
 WT-Code: 807681 www.kwt.or.at
 
@@ -39,7 +39,7 @@ Durch den Besuch der Website des Anbieters können Informationen über den Zugri
 
 1. Datenschutzerklärung für Klienten
 
-Diese Erklärung beschreibt, wie die einzelnen Standorte der APP Steuerberatung GmbH („wir“) Ihre personenbezogene Daten verarbeitet. Die Erklärung richtet sich an unsere bestehenden und ehemaligen Klienten, Interessenten und potentielle zukünftige Klienten, sowie ihre jeweiligen Gesellschafter, Organe und sonstigen Mitarbeiter.
+Diese Erklärung beschreibt, wie die FreshTax Steuerberatungs GmbH („wir“) Ihre personenbezogene Daten verarbeitet. Die Erklärung richtet sich an unsere bestehenden und ehemaligen Klienten, Interessenten und potentielle zukünftige Klienten, sowie ihre jeweiligen Gesellschafter, Organe und sonstigen Mitarbeiter.
 
 Wir werden Ihre personenbezogenen Daten zu folgenden Zwecken verarbeiten:
 
