@@ -28,3 +28,18 @@
 /* Kontakt */
 .contact-cards{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
 .contact-cards a{flex:1 1 260px;display:flex;align-items:center;gap:14px;background:var(--green-soft);border-radius:18px;padding:20px 24px;font-weight:600;color:var(--ink);text-decoration:none}
+
+/* Handy-Ansicht Unterseiten */
+@media (max-width:640px){
+  .page-hero{padding:40px 20px 28px}
+  .page-hero h1{font-size:38px}
+  .page-body{padding:0 16px 56px}
+  .prose{padding:22px 20px;font-size:16px;border-radius:20px}
+  .prose h2{font-size:24px;margin:40px 0 12px}
+  .prose h3{font-size:18px;margin:28px 0 8px}
+  .page-cta{padding:0 16px 56px}
+  .page-cta .cta-box h2{font-size:30px}
+  .team-solo{gap:24px}
+  .team-solo-img{max-width:220px}
+  .contact-cards a{flex:1 1 100%}
+}
