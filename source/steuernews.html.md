@@ -4,8 +4,6 @@ description: "Aktuelle Steuernachrichten aus Österreich – kompakt aufbereitet
 priority: 0.8
 ---
 
-# Steuernews
-
 Aktuelle Steuernachrichten aus Österreich – kompakt zusammengefasst von unserem [Expertenteam](/team). *Stand: Juli 2026*
 
 ## Neuer USt-Satz von 4,9 % auf Grundnahrungsmittel

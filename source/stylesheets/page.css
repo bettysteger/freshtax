@@ -1,0 +1,30 @@
+/* Unterseiten (Leistungen, Team, Kontakt, Steuernews, Impressum) */
+.page-header{padding:0}
+.page-hero{padding:72px 24px 56px}
+.page-hero h1{margin-top:12px;font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.035em}
+.page-body{padding:0 24px 96px}
+.prose{background:#fff;border:1px solid var(--border);border-radius:28px;padding:clamp(28px,5vw,64px);font-size:18px;line-height:1.7;color:#22413B}
+.prose > :first-child{margin-top:0}
+.prose h1{font-size:clamp(32px,4vw,44px);line-height:1.1;letter-spacing:-.03em;margin:56px 0 16px;color:var(--ink)}
+.prose h2{font-size:clamp(26px,3vw,34px);line-height:1.15;letter-spacing:-.02em;margin:56px 0 16px;color:var(--ink);font-weight:800}
+.prose h3{font-size:21px;margin:36px 0 10px;color:var(--ink);font-weight:700}
+.prose p{margin:0 0 18px}
+.prose ul,.prose ol{margin:0 0 18px;padding-left:1.3em}
+.prose li{margin:6px 0}
+.prose ul li::marker{color:var(--green-dark)}
+.prose a{color:var(--green-dark);text-decoration:underline;text-underline-offset:3px}
+.prose strong{color:var(--ink)}
+.prose hr{border:0;border-top:1px solid var(--border);margin:40px 0}
+.prose img{max-width:100%;height:auto}
+.page-cta{padding:0 24px 112px}
+.page-cta .cta-box h2{font-size:clamp(32px,4.5vw,52px)}
+/* Team */
+.team-solo{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.team-solo-img{flex:1 1 280px;max-width:360px;min-width:0}
+.team-solo-img img{width:100%;border-radius:24px;display:block}
+.team-solo-text{flex:1 1 420px;min-width:0}
+.team-solo-text h2:first-child{margin-top:0}
+.role-line{color:var(--muted);font-size:17px;margin-top:-8px}
+/* Kontakt */
+.contact-cards{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
+.contact-cards a{flex:1 1 260px;display:flex;align-items:center;gap:14px;background:var(--green-soft);border-radius:18px;padding:20px 24px;font-weight:600;color:var(--ink);text-decoration:none}
