@@ -3,16 +3,14 @@ title: Expertenteam
 description: "Adam Mogyoro, Steuerberater & Wirtschaftstreuhänder in Salzburg & Wien, begleitet Sie persönlich in allen steuerlichen und betriebswirtschaftlichen Fragen."
 ---
 
-<div class="columns team-solo" markdown="1">
-  <div class="column is-one-third">
-    <img src="/images/team/adam-mogyoro.jpg" alt="Adam Mogyoro" class="team-solo-photo">
-  </div>
-  <div class="column" markdown="1">
+<div class="team-solo" markdown="1">
+<div class="team-solo-img"><img src="/images/team/adam-mogyoro.jpg" alt="Adam Mogyoro, Steuerberater und Geschäftsführer von Freshtax"></div>
+<div class="team-solo-text" markdown="1">
 
-# Adam Mogyoro
+## Adam Mogyoro
 
-## Geschäftsführer
-{:.is-size-7}
+StB, BSc (WU), LL.M. · Geschäftsführer
+{:.role-line}
 
 ### Beruflicher Werdegang und Ausbildung
 
@@ -38,4 +36,5 @@ description: "Adam Mogyoro, Steuerberater & Wirtschaftstreuhänder in Salzburg &
 * Umgründungen und betriebswirtschaftliche Beratung
 * Erstellung von Jahresabschlüssen und laufende Buchhaltung
 
-
+</div>
+</div>

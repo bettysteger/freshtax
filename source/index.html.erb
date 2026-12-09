@@ -1,12 +1,219 @@
 ---
 title: "Steuerberatung in Salzburg & Wien"
-description: "Wir bieten Ihnen maßgeschneiderte Lösungen für Ihr Unternehmen an. Neben der Erstellung von Steuererklärungen sowie der laufenden steuerlichen Beratung fokussieren wir uns auf folgende Kernbereiche: Unternehmensgründungen (Start-Ups), Buchhaltung, Unternehmensberatung und Steueroptimierung"
+description: "Freshtax – Steuerberater & Wirtschaftstreuhänder in Salzburg und Wien. Unternehmensgründung, Buchhaltung & Lohnverrechnung, Unternehmensberatung, Steueroptimierung und Steuerberatung für Fußballprofis."
+layout: false
 ---
-<% content_for :hero do %>
- <video autoplay muted loop playsinline preload="auto" class="hero-logo">
-  <source src="/videos/freshtax_3d_full360.mp4" type="video/mp4">
-</video>
-  <h1>Getting tax done!</h1>
-  <p>Steuerberater & Wirtschaftstreuhänder</p>
-  <p>Wien - Salzburg</p>
-<% end %>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= current_page.data.title %> • FreshTax</title>
+<meta name="description" content="<%= meta_description %>">
+<meta property="og:title" content="<%= current_page.data.title %>">
+<meta property="og:site_name" content="FreshTax - Steuerberatung">
+<meta property="og:url" content="<%= page_url %>">
+<meta property="og:description" content="<%= meta_description %>">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#002d2a">
+<link rel="canonical" href="<%= page_url %>">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stylesheets/home.css">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-176040335-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'UA-176040335-1');
+</script>
+</head>
+<body>
+
+<header id="top">
+<div class="topbar">
+<div class="wrap">
+<nav aria-label="Hauptnavigation">
+<a href="#top" class="logo" aria-label="Freshtax Startseite"><img src="/images/logo.png" alt="Freshtax" width="172" height="40"></a>
+<div class="nav-links">
+<a href="#leistungen">Leistungen</a>
+<a href="#fussball">Fußballprofis</a>
+<a href="#ablauf">So läuft's</a>
+<a href="/steuernews/">Steuernews</a>
+<a href="#team">Team</a>
+<a href="#kontakt">Kontakt</a>
+<a href="mailto:office@freshtax.at" class="nav-cta">Erstgespräch buchen</a>
+</div>
+</nav>
+</div>
+</div>
+
+<div class="hero-outer">
+<div class="wrap">
+<div class="hero">
+<div class="hero-text">
+<div class="pill"><span class="dot"></span>Steuerberater &amp; Wirtschaftstreuhänder · Salzburg &amp; Wien</div>
+<h1>Getting <span class="mark">tax</span> done.</h1>
+<p>Steuerberatung für Gründer:innen, Start-ups und Selbständige, die lieber ihr Business bauen als Belege sortieren. Digital, persönlich und ohne Fachchinesisch.</p>
+<div class="hero-ctas">
+<a href="mailto:office@freshtax.at" class="btn btn-dark">Erstgespräch vereinbaren
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="mailto:office@freshtax.at" class="btn btn-ghost">office@freshtax.at</a>
+</div>
+</div>
+
+<div class="hero-card-wrap" aria-hidden="true">
+<div class="todo-card">
+<div class="todo-head"><div class="todo-brand"><img src="/images/monogram.png" alt=""><div class="todo-title">Deine To-dos</div></div><div class="badge">macht Freshtax</div></div>
+<ul class="todos">
+<li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>UVA eingereicht</li>
+<li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Lohnverrechnung erledigt</li>
+<li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Belege verbucht</li>
+<li><span class="check open"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Jahresabschluss in Arbeit</li>
+<li><span class="check open"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Steuererklärung vorbereitet</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<div class="strip" aria-hidden="true">
+<div class="wrap"><span>GmbH-Gründung</span><span>•</span><span>Buchhaltung</span><span>•</span><span>Lohnverrechnung</span><span>•</span><span>UVA</span><span>•</span><span>Jahresabschluss</span><span>•</span><span>Steueroptimierung</span><span>•</span><span>Fußballprofis</span></div>
+</div>
+
+<main>
+<section id="leistungen">
+<div class="wrap">
+<div class="section-head">
+<div style="max-width:640px">
+<div class="eyebrow">Leistungen</div>
+<h2 class="h2">Was wir für dich erledigen.</h2>
+</div>
+<p>Von der Gründung bis zur Steuererklärung: ein Ansprechpartner, der dein Business versteht und deine Fristen im Blick behält.</p>
+</div>
+<div class="cards">
+<article class="card">
+<div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+<h3>Unternehmensgründung</h3>
+<p>GmbH, KG, GesbR oder Einzelunternehmen? Wir finden mit dir die passende Rechtsform, checken deinen Businessplan, suchen Förderungen und klären die Sozialversicherung.</p>
+</article>
+<article class="card">
+<div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 9v11"/></svg></div>
+<h3>Buchhaltung &amp; Lohnverrechnung</h3>
+<p>Das Rundumpaket: Einnahmen und Ausgaben, Anlagen, Löhne und UVA. Immer aktuell bei Sozialversicherung, Arbeitsrecht und Kollektivvertrag.</p>
+</article>
+<article class="card">
+<div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-6 4 4 8-10M15 8h6v6"/></svg></div>
+<h3>Unternehmensberatung</h3>
+<p>Strategie planen und umsetzen: Investitions- und Rentabilitätsrechnungen, Businessplan, Soll-Ist-Vergleich und eine klare Linie für dein Unternehmen.</p>
+</article>
+<article class="card">
+<div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M17 7H9.5a3 3 0 000 6h5a3 3 0 010 6H7"/></svg></div>
+<h3>Steueroptimierung</h3>
+<p>Alle deine Steuerangelegenheiten richtig und pünktlich, plus gezielte Maßnahmen, die deine Steuerlast privat und betrieblich senken.</p>
+</article>
+</div>
+<div class="extra">
+<div><strong>Außerdem:</strong> Steuererklärungen und laufende Steuerberatung, für dein Unternehmen und für dich privat.</div>
+<a href="#kontakt">Jetzt anfragen →</a>
+</div>
+</div>
+</section>
+
+<section id="fussball">
+<div class="wrap fb-box">
+<div class="fb-text">
+<div class="eyebrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.5l4.3 3.1-1.6 5h-5.4l-1.6-5z"/><path d="M12 7.5V2.5M16.3 10.6l4.6-1.6M14.7 15.6l2.9 4M9.3 15.6l-2.9 4M7.7 10.6L3.1 9"/></svg>Spezialgebiet</div>
+<h2 class="h2">Steuerberatung für Fußballprofis.</h2>
+<p>Du spielst schon Profi oder bist auf dem Weg dorthin? Wir begleiten dich steuerlich durch deine Karriere. Dabei haben wir jahrelange Erfahrung und betreuen bereits zahlreiche Fußballprofis im In- und Ausland.</p>
+<a href="mailto:office@freshtax.at?subject=Steuerberatung%20f%C3%BCr%20Fu%C3%9Fballprofis" class="btn">Jetzt Kontakt aufnehmen
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<div class="fb-items">
+<div class="fb-item"><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><h3>Vom Nachwuchs zum Profivertrag</h3><p>Wir begleiten dich ab dem ersten Vertrag und wachsen mit deiner Karriere mit.</p></div>
+<div class="fb-item"><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><h3>Wechsel ins Ausland</h3><p>Wohnsitz, Ansässigkeit und Doppelbesteuerung: damit du nicht doppelt zahlst.</p></div>
+<div class="fb-item"><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><h3>Gehalt, Prämien &amp; Handgeld</h3><p>Alle Einkünfte aus deinem Vertrag richtig erfasst und versteuert.</p></div>
+<div class="fb-item"><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><h3>Werbung &amp; Sponsoring</h3><p>Einnahmen aus Werbeverträgen und Social Media steuerlich sauber geregelt.</p></div>
+</div>
+</div>
+</section>
+
+<section id="ablauf">
+<div class="wrap">
+<div class="eyebrow">So läuft's</div>
+<h2 class="h2">Drei Schritte zu weniger Papierkram.</h2>
+<div class="steps">
+<div class="step"><div class="step-no">01</div><h3>Kennenlernen</h3><p>Im Erstgespräch erzählst du uns von deinem Business. Wir klären, was du brauchst und wie wir zusammenarbeiten.</p></div>
+<div class="step"><div class="step-no">02</div><h3>Belege in die Dropbox</h3><p>Du bekommst deinen eigenen Dropbox-Ordner als Austauschordner mit uns. Belege einfach reinlegen, vom Handy oder Laptop. Kein Schuhkarton, kein Postweg.</p></div>
+<div class="step"><div class="step-no">03</div><h3>Wir erledigen den Rest</h3><p>Buchhaltung, Meldungen, Fristen und FinanzOnline: Wir kümmern uns darum, du behältst den Überblick.</p></div>
+</div>
+</div>
+</section>
+
+<section id="team">
+<div class="wrap">
+<div class="photo"><img src="/images/team/adam-mogyoro.jpg" alt="Adam Mogyoro, Steuerberater und Geschäftsführer von Freshtax" width="650" height="767" loading="lazy"></div>
+<div class="team-text">
+<div class="eyebrow">Dein Steuerberater</div>
+<h2 class="h2">Adam Mogyoro</h2>
+<div class="role">StB, BSc (WU), LL.M. · Geschäftsführer</div>
+<p>Bei Freshtax berät dich Adam persönlich, in steuerlichen und betriebswirtschaftlichen Fragen. Er hat an der WU Wien studiert, Erfahrung bei KPMG und der SOT Süd-Ost Treuhand gesammelt und unterrichtet Steuerrecht und Rechnungswesen am WIFI.</p>
+<ul class="chips">
+<li>Einkommensteuer</li><li>Umsatz- &amp; Verkehrsteuern</li><li>Gründung &amp; Start-ups</li><li>Betriebsübergaben</li><li>Umgründungen</li><li>Jahresabschluss</li><li>Buchhaltung</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="kontakt">
+<div class="wrap cta-box">
+<div>
+<h2>Bereit, Steuern abzuhaken?</h2>
+<p>Schreib uns kurz, worum es geht. Wir melden uns schnell und klären im Erstgespräch, wie wir dich am besten unterstützen.</p>
+</div>
+<div class="cta-links">
+<a href="mailto:office@freshtax.at">office@freshtax.at <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div>
+<img class="foot-logo" src="/images/logo-white.png" alt="Freshtax" width="172" height="34">
+<div>FreshTax Steuerberatungs GmbH<br>Weng 249, 5453 Werfenweng · Salzburg &amp; Wien</div>
+</div>
+<div class="foot-links">
+<a href="/kontakt/">Kontakt</a>
+<a href="/steuernews/">Steuernews</a>
+<a href="/impressum/">Impressum</a>
+<a href="/AAB_2026.pdf" target="_blank" rel="noopener">AAB 2026 (PDF)</a>
+<a href="https://www.facebook.com/www.freshtax.at" rel="noopener">Facebook</a>
+</div>
+<div class="copy">© FreshTax <%= Date.today.strftime('%Y') %></div>
+</div>
+</footer>
+
+
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", user => {
+      if (!user) {
+        window.netlifyIdentity.on("login", () => {
+          document.location.href = "/admin/";
+        });
+      }
+    });
+  }
+</script>
+</body>
+</html>
