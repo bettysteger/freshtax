@@ -35,7 +35,8 @@
 <div class="wrap">
 <nav aria-label="Hauptnavigation">
 <a href="/" class="logo" aria-label="Freshtax Startseite"><img src="/images/logo.png" alt="Freshtax" width="172" height="40"></a>
-<div class="nav-links">
+<button class="burger" type="button" aria-label="Menü" aria-expanded="false" onclick="var n=this.parentNode;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
+<div class="nav-links" onclick="if(event.target.tagName==='A')this.parentNode.classList.remove('open')">
 <a href="/leistungen/">Leistungen</a>
 <a href="/#fussball">Fußballprofis</a>
 <a href="/steuernews/">Steuernews</a>
